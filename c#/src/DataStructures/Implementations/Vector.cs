@@ -41,7 +41,7 @@ namespace DataStructures.Implementations
             }
 
             _data[Count] = item;
-            Count += 1;
+            Count++;
         }
 
         public void Insert(T item, int index)
@@ -59,7 +59,7 @@ namespace DataStructures.Implementations
 
         public T Pop()
         {
-            Count -= 1;
+            Count--;
             var last = _data[Count];
             _data[Count] = default;
             return last;
